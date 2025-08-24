@@ -1,0 +1,54 @@
+body{
+    background-color: #2f939a;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    
+}
+img{
+    padding-top: 200px;
+    height: 200px;
+    width: 200px;
+}
+.container1{
+    position: relative;
+    margin-top: 100px;
+    text-align: center;
+    height: 600px;
+    width: 600px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px #424ae9;
+
+}
+
+.container4{
+    font-size: 18px;
+    font-family: sans-serif;
+}
+
+#flip{
+    height: 35px;
+    width: 110px;
+    border-radius: 5px;
+    background-color: #2f939a;
+    color: white;
+    border-color: #424ae9;
+}
+#reset{
+    height: 35px;
+    width: 110px;
+    border-radius: 5px;
+    color: #424ae9;
+    border-color: #424ae9;   
+}
+#head{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+#tail{
+    position: absolute;
+    top: 40px;
+    right: 10px;
+}
